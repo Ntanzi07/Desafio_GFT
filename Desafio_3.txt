@@ -1,0 +1,18 @@
+Estou desenvolvendo um exercício de Programação Orientada a Objetos em Java.
+O desafio é criar um sistema de gerenciamento de tarefas.
+O sistema deve ter os seguintes requisitos:
+
+Uma classe Tarefa com propriedades: Descricao, Prioridade e Status.
+Uma classe ListaDeTarefas que armazene uma lista de tarefas.
+
+Deve permitir:
+Adicionar tarefas
+Listar todas as tarefas
+Marcar uma tarefa como concluída
+Permitir filtrar apenas as tarefas concluídas.
+
+Quero que você:
+Me explique passo a passo como organizar as classes e métodos usando POO.
+Depois, me mostre um exemplo de código completo em Java que implemente isso.
+
+Se possível, adicione um menu simples no console para interagir com o sistema (adicionar, listar, concluir, filtrar).
